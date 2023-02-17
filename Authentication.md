@@ -1,5 +1,3 @@
-# Authentication
-
 All network requests to Nimblebit's servers require authentication that mostly follows the same pattern:
 
 ```
