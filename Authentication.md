@@ -1,4 +1,4 @@
-All network requests to Nimblebit's servers require authentication that mostly follows the same pattern:
+All network requests sent to Nimblebit's servers require authentication that mostly follows the same pattern:
 
 ```
 endpoint/playerId/salt/hash
