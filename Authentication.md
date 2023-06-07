@@ -1,4 +1,4 @@
-## Basic Authentication
+## Basic authentication
 
 All network requests sent to Nimblebit's servers require authentication that mostly follows the same pattern:
 
