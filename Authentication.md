@@ -40,7 +40,7 @@ We can, however, take advantage of scenario #2 to obtain your playerId playerSs 
 2. The tinyburg library makes a request that it would like to sign in to a new cloud sync save game - your cloud sync save.
 3. You will receive an email from Nimblebit cloud sync with a verification code to finish the sync process
 4. You will have to enter that verification code to the tinyburg library at which point it will send it off to Nimblebit to prove that you authorized this new sync sign in.
-5. Nimblebit will send back your playerId and playerSs (as it still thinks that we are a new device trying to sync your cloud save) and tinyburg will save that for future requests
+5. Nimblebit will send back your playerId and playerSs (as it still thinks that we are a new device trying to sync your cloud save) and tinyburg will save your credentials to a file for future requests
 
 None of this is possible without the player's consent - no one can simply login to your cloud sync. You will be sent an email from Nimblebit with the verification code and if you choose not to provide the verification code then things just won't work. This library can not just get into anyone's cloud sync.
 
